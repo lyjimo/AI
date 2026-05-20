@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 色彩展示</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#0f172a,#1e293b);
+      color:white;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:40px;
+    }
+
+    .container{
+      width:100%;
+      max-width:1200px;
+      text-align:center;
+    }
+
+    h1{
+      font-size:48px;
+      margin-bottom:15px;
+      letter-spacing:2px;
+    }
+
+    p{
+      color:#cbd5e1;
+      margin-bottom:40px;
+      font-size:18px;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.08);
+      border-radius:20px;
+      overflow:hidden;
+      backdrop-filter:blur(10px);
+      transition:0.4s;
+      box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .card:hover{
+      transform:translateY(-10px) scale(1.02);
+    }
+
+    .image{
+      height:260px;
+    }
+
+    .red{
+      background:linear-gradient(135deg,#ff0000,#ff6b6b);
+    }
+
+    .green{
+      background:linear-gradient(135deg,#00c853,#69f0ae);
+    }
+
+    .blue{
+      background:linear-gradient(135deg,#2962ff,#82b1ff);
+    }
+
+    .card h2{
+      padding:20px 10px 10px;
+      font-size:28px;
+    }
+
+    .card p{
+      padding:0 20px 25px;
+      font-size:15px;
+      color:#e2e8f0;
+      margin:0;
+    }
+
+    footer{
+      margin-top:50px;
+      color:#94a3b8;
+      font-size:14px;
+    }
+
+    .ai-text{
+      margin-top:50px;
+      font-size:42px;
+      font-weight:bold;
+      background:linear-gradient(90deg,#ff0000,#00ff88,#0066ff);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      animation:glow 3s infinite linear;
+    }
+
+    @keyframes glow{
+      0%{filter:brightness(1);}
+      50%{filter:brightness(1.5);}
+      100%{filter:brightness(1);}
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>AI Color World</h1>
+    <p>未来科技 · 色彩灵感 · AI 创意展示</p>
+
+    <div class="gallery">
+
+      <div class="card">
+        <div class="image red"></div>
+        <h2>Red</h2>
+        <p>热情、力量、未来感。</p>
+      </div>
+
+      <div class="card">
+        <div class="image green"></div>
+        <h2>Green</h2>
+        <p>自然、生命、智能成长。</p>
+      </div>
+
+      <div class="card">
+        <div class="image blue"></div>
+        <h2>Blue</h2>
+        <p>科技、冷静、无限可能。</p>
+      </div>
+
+    </div>
+
+    <div class="ai-text">
+      AI
+    </div>
+
+    <footer>
+      © 2026 AI Creative Website
+    </footer>
+
+  </div>
+
+</body>
+</html>
